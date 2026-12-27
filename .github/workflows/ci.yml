@@ -88,7 +88,7 @@ jobs:
         run: make build
 
       - name: 静的解析を実行する
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: ${{ env.GOLANGCI_LINT_VERSION }}
           # 設定はリポジトリの .golangci.yml を使う。ローカルと同一にするため。
